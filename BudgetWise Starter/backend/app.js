@@ -11,6 +11,3 @@ app.use(errorhandler);
 
 const port = 8000
 app.listen(port, () => console.log(`Serving on: http://localhost:${port}`));
-
-
-
